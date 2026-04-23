@@ -1,0 +1,7 @@
+| Tiêu chí                      | Hibernate Query Language                                                              | Native Query (SQL thuần)                                                  |
+| ----------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| Cách viết                     | Dựa trên **Entity và thuộc tính** trong Java                                          | Dựa trên **tên bảng và cột** trong DB                                     |
+| Độ an toàn khi DB thay đổi    | Nếu đổi tên cột trong DB nhưng Entity vẫn giữ nguyên field → HQL không bị ảnh hưởng   | Nếu đổi tên cột trong DB → SQL thuần sẽ lỗi ngay vì tham chiếu trực tiếp  |
+| Tính trừu tượng               | HQL giúp lập trình viên làm việc với **object-oriented model**                        | SQL thuần gắn chặt với **schema DB**                                      |
+| Khả năng tái sử               | Dễ tái sử dụng, dễ bảo trì                                                            | Khó bảo trì, dễ lỗi khi DB thay đổi                                       |
+| SQL Injection                 | HQL hỗ trợ binding tham số (``:paramName``) → an toàn hơn                             | SQL thuần dễ bị tấn công nếu nối chuỗi trực tiếp                          |
